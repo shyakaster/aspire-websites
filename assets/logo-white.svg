@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 96">
+  <rect x="2" y="2" width="92" height="92" rx="22" fill="#FAF6EF"/>
+  <path d="M20 68 L44 30 L56 50" fill="none" stroke="#0B3D2E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52 68 L66 46 L78 68" fill="none" stroke="#F0A22E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="112" y="52" font-family="Sora, 'Segoe UI', Arial, sans-serif" font-size="40" font-weight="700" fill="#FAF6EF" letter-spacing="-0.5">Aspire</text>
+  <text x="114" y="80" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#F0A22E" letter-spacing="6.5">WEBSITES</text>
+</svg>

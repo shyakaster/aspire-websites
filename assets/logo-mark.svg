@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <rect x="2" y="2" width="92" height="92" rx="22" fill="#0B3D2E"/>
+  <!-- Peak / A mark: two slopes forming a summit, amber rising stroke -->
+  <path d="M20 68 L44 30 L56 50" fill="none" stroke="#FAF6EF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52 68 L66 46 L78 68" fill="none" stroke="#F0A22E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
