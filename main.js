@@ -52,9 +52,12 @@
         "?subject=" + encodeURIComponent(subject) +
         "&body=" + encodeURIComponent(lines.join("\n"));
 
+            // Clear the form and show the confirmation message
+      form.reset();
       var status = document.getElementById("form-status");
       if (status) {
         status.classList.add("show");
+        status.scrollIntoView({ behavior: "smooth", block: "center" });
       }
       window.location.href = href;
     });
